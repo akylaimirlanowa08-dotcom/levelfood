@@ -1,0 +1,77 @@
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: black;
+}
+
+.card img {
+    width: 100%;
+}
+
+.btns button {
+    padding: 8px 20px;
+    margin-right: 5px;
+}
+
+
+.btns button:first-child{
+    background-color: #E23636;
+    border: none;
+    color: white;
+    border-radius: 10px;
+}
+
+.btns button:last-child {
+    background: none;
+    color: #E23636;
+    border: none;
+    border: 1px solid #E23636;
+    border-radius: 10px;
+}
+
+
+
+.container-block {
+    grid-template-columns: 1fr;
+    padding: 20px;
+}
+
+.text {
+    flex-direction: column;
+    padding: 15px;
+}
+
+
+.products {
+    grid-template-columns: 1fr;
+    padding: 20px;
+}
+
+
+.about {
+    display: grid;
+    gap: 40px;
+}
+
+.colum {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.kilt img {
+    width: 100%;
+
+}
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    padding: 40px 0;
+}
